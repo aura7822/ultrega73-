@@ -8,7 +8,7 @@ module.exports = {
 
   async execute(sock, chatId, userMessage, sender) {
     try {
-      const owners = ["254113334497@s.whatsapp.net"]; // replace with your ID
+      const owners = ["254xxxxx@s.whatsapp.net"]; // replace with your ID
 
       if (!owners.includes(sender)) {
         await sock.sendMessage(chatId, { text: "❌ You are not authorized to use this command." });

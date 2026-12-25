@@ -1,6 +1,5 @@
 const { handleWelcome } = require('../lib/welcome');
 const { isWelcomeOn, getWelcome } = require('../lib/index');
-const { channelInfo } = require('../lib/messageConfig');
 const fetch = require('node-fetch');
 
 async function welcomeCommand(sock, chatId, message, match) {
@@ -104,8 +103,7 @@ async function handleJoinEvent(sock, id, participants) {
                     await sock.sendMessage(id, {
                         image: imageBuffer,
                         caption: finalMessage,
-                        mentions: [participantString],
-                        ...channelInfo
+                        mentions: [participantString]
                     });
                     continue; // Skip to next participant
                 }
@@ -116,8 +114,7 @@ async function handleJoinEvent(sock, id, participants) {
             // Send text message (either custom message or fallback)
             await sock.sendMessage(id, {
                 text: finalMessage,
-                mentions: [participantString],
-                ...channelInfo
+                mentions: [participantString]
             });
         } catch (error) {
             console.error('Error sending welcome message:', error);
@@ -138,8 +135,7 @@ async function handleJoinEvent(sock, id, participants) {
             
             await sock.sendMessage(id, {
                 text: fallbackMessage,
-                mentions: [participantString],
-                ...channelInfo
+                mentions: [participantString]
             });
         }
     }

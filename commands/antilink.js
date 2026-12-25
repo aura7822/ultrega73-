@@ -1,7 +1,7 @@
 const { setAntilink, getAntilink, removeAntilink } = require('../lib/index');
 const isAdmin = require('../lib/isAdmin');
 
-const OWNER_JID = '254119750041@s.whatsapp.net'; // Bot owner JID
+const OWNER_JID = '254xxxxx@s.whatsapp.net'; // Bot owner JID
 
 // Normalize JID to compare correctly
 function normalizeJid(jid) {

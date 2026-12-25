@@ -10,12 +10,12 @@ async function helpCommand(sock, chatId, message) {
 ❖ 
 ❖  ════⦗ H E  L  L  O    W  O  R  L D ⦘════
 ❖
-❖     *🖥️ ${settings.botName || 'ultrega73™ '} *
+❖     *🖥️ ${settings.botName || 'ultrega73® '} *
 ❖      Version: *${settings.version || '2.0.5'}*
 ❖      by ${settings.botOwner || 'aura '}
 ❖      GITHUB : ${global.ytch}
 ❖      📸Instagram : _t.y.p.i.c.a.l.l.y_aura_73
-❖      PLUGINS : 110
+❖      PLUGINS : 117
 ❖      📶Status: 🟢 SYSTEMS NOMINAL
 ❖      🚀SPEED : 437.77 ms ⚡
 ❖      🕟RESPONSE TIME: 0.00025ms

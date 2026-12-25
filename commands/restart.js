@@ -7,7 +7,7 @@ module.exports = {
   async execute(sock, chatId, userMessage, sender) {
     try {
       // --- Define bot owners ---
-      const owners = ["254113334497@s.whatsapp.net"]; // replace with your WhatsApp ID(s)
+      const owners = ["254xxxxx@s.whatsapp.net"]; // replace with your WhatsApp ID(s)
 
       // --- Check if sender is owner ---
       if (!owners.includes(sender)) {

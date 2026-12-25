@@ -1,4 +1,4 @@
-
+//baby steps
 require('./settings')
 
 const { Boom } = require('@hapi/boom')
@@ -33,7 +33,7 @@ const settings = require('./settings')
 
 setInterval(() => store.writeToFile(), settings.storeWriteInterval || 10000)
 
-global.botname = "aurora®"
+global.botname = "ultrega®"
 global.themeemoji = "•"
 
 let owner = JSON.parse(fs.readFileSync('./data/owner.json'))

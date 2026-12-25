@@ -2,21 +2,8 @@ const fs = require('fs');
 const path = require('path');
 const isOwnerOrSudo = require('../lib/isOwner');
 
-// Fallback so a missing/renamed channelInfo module can never crash the command.
-// If your project already exports channelInfo from somewhere, point this at it.
-let channelInfo = {};
-try {
-    ({ channelInfo } = require('../lib/channelInfo'));
-} catch (_) {
-    // no channelInfo module found — falls back to {} above
-}
-
 // Set of emojis to randomly react with
-const STATUS_REACTION_EMOJIS = ['🐾', '🇰🇪', '🪑'];
-
-function getRandomReactionEmoji() {
-    return STATUS_REACTION_EMOJIS[Math.floor(Math.random() * STATUS_REACTION_EMOJIS.length)];
-}
+const STATUS_REACTION_EMOJIS = ['👍', '❤️', '😂', '😮', '😢', '🎉'];
 
 // Path to store auto status configuration
 const configPath = path.join(__dirname, '../data/autoStatus.json');
@@ -105,8 +92,7 @@ async function autoStatusCommand(sock, chatId, msg, args) {
                 config.reactOn = true;
                 saveConfig(config);
                 await sock.sendMessage(chatId, {
-                    text: '💫 Status reactions have been enabled!\nBot will now react to status updates.',
-                    ...channelInfo
+                    text: '💫 Status reactions have been enabled!\nBot will now react to status updates.'
                 });
             } else if (reactCommand === 'off') {
                 config.reactOn = false;

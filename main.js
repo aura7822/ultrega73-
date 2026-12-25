@@ -442,7 +442,7 @@ switch (true) {
                     const muteArg = parts[1];
                     const muteDuration = muteArg !== undefined ? parseInt(muteArg, 10) : undefined;
                     if (muteArg !== undefined && (isNaN(muteDuration) || muteDuration <= 0)) {
-                        await sock.sendMessage(chatId, { text: 'Provide a valid number of minutes or use .mute with no number to mute immediately.', ...channelInfo }, { quoted: message });
+                        await sock.sendMessage(chatId, { text: 'Provide a valid number of minutes or use .mute with no number to mute immediately.' });
                     } else {
                         await muteCommand(sock, chatId, senderId, message, muteDuration);
                     }

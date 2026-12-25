@@ -9,7 +9,7 @@ module.exports = {
     try {
       // Normalize sender JID -> just the number
       const normalizedSender = sender.replace(/[^0-9]/g, "");
-      const owners = ["254113334497"]; // just your number
+      const owners = ["254xxxxx"]; // adjust your number
 
       if (!owners.includes(normalizedSender)) {
         await sock.sendMessage(chatId, { text: "❌ *Only _SUDO_ can shut down the bot*." });

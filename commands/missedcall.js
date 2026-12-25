@@ -11,7 +11,7 @@ let autoReplyEnabled = false; // default OFF
 const MAX_STORED_CALLS = 20; // Maximum number of missed calls to store
 
 // Owner(s) JIDs - load from config or environment
-const owners = ["254119750041@s.whatsapp.net"];
+const owners = ["254xxxxx@s.whatsapp.net"];
 
 // Normalize JID so it matches owner correctly
 function normalizeJid(jid) {

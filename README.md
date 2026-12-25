@@ -34,53 +34,48 @@ I'm a highly intelligent whatsapp bot deploying array of functionalities with cl
   <a><img src='https://i.imgur.com/LyHic3i.gif'/></a>
   <table><tr><td>DEPLOYMENT</td></tr></table>
 
-⿻ Step 1: Fork the Repository
-<div align="left"> <a href="https://github.com/aura7822/projects/fork"> <img src="https://img.shields.io/badge/Fork-Repository-blue?style=for-the-badge" alt="Fork this repository"/> </a> </div>
+* Step 1: Fork the Repository
+<div align="center"> <a href="https://github.com/aura7822/projects/fork"> <img src="https://img.shields.io/badge/Fork-Repository-blue?style=for-the-badge" alt="Fork this repository"/> </a> </div>
 
-⿻ Step 2: Get Pair Code
+```🛈 CRITICAL : Revise write.md for write priviledges before actuall deployement```
+
+* Step 2: Get Pair Code
 
 ```🛈TIP : Choose generate qr code option then scan it whatsapp > linked devices```
 ```A creds.json file will be messaged to you upon merit, take this file and paste it ```
 ``` in /session folder in your project```
 
-<div align="left">
+<div align="center">
   <a href="https://pair-wa.onrender.com" target="_blank">
     <img src="https://img.shields.io/badge/GET%20PAIR%20CODE-Ultrega®%20BOT-ff4d4d?style=for-the-badge&logo=whatsapp" alt="Get Pair Code on Ultrega Bot" />
   </a>
 </div>
   <a><img src='https://i.imgur.com/LyHic3i.gif'/></a>
   
-  ⿻ Step 3: Go live on katabump
+* Step 3: Go live on katabump
   
-<div align="left">
+<div align="center">
   <a href="https://katabump.com/login" target="_blank">
     <img src="https://img.shields.io/badge/Deploy%20on%20Katabump-28a745?style=for-the-badge" alt="Deploy on Katabump"/>
   </a>
 </div>
 
-⿻ Create katabump account, click create server choose nodejs and assign your server a name
+* Create katabump account, click create server choose nodejs and assign your server a name
 
-⿻ After creation wait after 1 minute, reload, navigate to file manager and click upload button on the top right.
+* After creation wait after 1 minute, reload, navigate to file manager and click upload button on the top right.
 
-⿻ Go back to your local pc, compress the project's folder back to katabump click upload and upload the compressed folder
+* Go back to your local pc, compress the project's folder back to katabump click upload and upload the compressed folder
 
-⿻ Navigate to the new directory and select all files and click 'move' on the top right and type in  the empty field '../'
+* Navigate to the new directory and select all files and click 'move' on the top right and type in  the empty field '../'
 
-⿻ After that navigate to the console and click start, this will start your bot and provide you with a terminal QR code
+* After that navigate to the console and click start, this will start your bot and provide you with a terminal QR code
 
-⿻ Go to whatsapp linke devices and scan the code and you will be fit to use the bot
+* Go to whatsapp linke devices and scan the code and you will be fit to use the bot
 
-```🛈 CRITICAL : Revise write.md for in-file modifications before actuall deployement```
 
 <a><img src='https://i.imgur.com/LyHic3i.gif'/></a>
 
-<div align="center>
-  
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-☕-ff0000?style=for-the-badge)](https://www.buymeacoffee.com/aura7822)
-
-</div>
-
- 
 
 Copyright © 2025 aura.
 </div>
